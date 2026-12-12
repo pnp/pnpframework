@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 - Fixed client-side component lookup and Contact web-part modernization for unconfigured contacts and missing email addresses [#1331](https://github.com/pnp/pnpframework/pull/1331) [#1330](https://github.com/pnp/pnpframework/pull/1330) [#1329](https://github.com/pnp/pnpframework/pull/1329) [YifengMao - Yifeng]
 - Improved modernization warnings for nonmatching list-view fallbacks and publishing failures, retaining returned server errors [#1334](https://github.com/pnp/pnpframework/pull/1334) [#1333](https://github.com/pnp/pnpframework/pull/1333) [YifengMao - Yifeng]
 - Fixed NoScript guards: respect tenant property-bag override, exempt SPFx custom actions #1227 [nicolaor - Rene Nicolao]
+- Added the missing Office 365 geography codes #1259 [svermaak - svermaak]
 
 ## [1.22.0]
 

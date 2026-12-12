@@ -20621,6 +20621,12 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.AUS
   fullName: PnP.Framework.Enums.Office365Geography.AUS
   nameWithType: Office365Geography.AUS
+- uid: PnP.Framework.Enums.Office365Geography.AUT
+  name: AUT
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_AUT
+  commentId: F:PnP.Framework.Enums.Office365Geography.AUT
+  fullName: PnP.Framework.Enums.Office365Geography.AUT
+  nameWithType: Office365Geography.AUT
 - uid: PnP.Framework.Enums.Office365Geography.BRA
   name: BRA
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_BRA
@@ -20639,12 +20645,30 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.CHE
   fullName: PnP.Framework.Enums.Office365Geography.CHE
   nameWithType: Office365Geography.CHE
+- uid: PnP.Framework.Enums.Office365Geography.CHL
+  name: CHL
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_CHL
+  commentId: F:PnP.Framework.Enums.Office365Geography.CHL
+  fullName: PnP.Framework.Enums.Office365Geography.CHL
+  nameWithType: Office365Geography.CHL
 - uid: PnP.Framework.Enums.Office365Geography.DEU
   name: DEU
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_DEU
   commentId: F:PnP.Framework.Enums.Office365Geography.DEU
   fullName: PnP.Framework.Enums.Office365Geography.DEU
   nameWithType: Office365Geography.DEU
+- uid: PnP.Framework.Enums.Office365Geography.DNK
+  name: DNK
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_DNK
+  commentId: F:PnP.Framework.Enums.Office365Geography.DNK
+  fullName: PnP.Framework.Enums.Office365Geography.DNK
+  nameWithType: Office365Geography.DNK
+- uid: PnP.Framework.Enums.Office365Geography.ESP
+  name: ESP
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_ESP
+  commentId: F:PnP.Framework.Enums.Office365Geography.ESP
+  fullName: PnP.Framework.Enums.Office365Geography.ESP
+  nameWithType: Office365Geography.ESP
 - uid: PnP.Framework.Enums.Office365Geography.EUR
   name: EUR
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_EUR
@@ -20663,12 +20687,30 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.GBR
   fullName: PnP.Framework.Enums.Office365Geography.GBR
   nameWithType: Office365Geography.GBR
+- uid: PnP.Framework.Enums.Office365Geography.IDN
+  name: IDN
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_IDN
+  commentId: F:PnP.Framework.Enums.Office365Geography.IDN
+  fullName: PnP.Framework.Enums.Office365Geography.IDN
+  nameWithType: Office365Geography.IDN
 - uid: PnP.Framework.Enums.Office365Geography.IND
   name: IND
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_IND
   commentId: F:PnP.Framework.Enums.Office365Geography.IND
   fullName: PnP.Framework.Enums.Office365Geography.IND
   nameWithType: Office365Geography.IND
+- uid: PnP.Framework.Enums.Office365Geography.ISR
+  name: ISR
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_ISR
+  commentId: F:PnP.Framework.Enums.Office365Geography.ISR
+  fullName: PnP.Framework.Enums.Office365Geography.ISR
+  nameWithType: Office365Geography.ISR
+- uid: PnP.Framework.Enums.Office365Geography.ITA
+  name: ITA
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_ITA
+  commentId: F:PnP.Framework.Enums.Office365Geography.ITA
+  fullName: PnP.Framework.Enums.Office365Geography.ITA
+  nameWithType: Office365Geography.ITA
 - uid: PnP.Framework.Enums.Office365Geography.JPN
   name: JPN
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_JPN
@@ -20681,6 +20723,18 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.KOR
   fullName: PnP.Framework.Enums.Office365Geography.KOR
   nameWithType: Office365Geography.KOR
+- uid: PnP.Framework.Enums.Office365Geography.MEX
+  name: MEX
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_MEX
+  commentId: F:PnP.Framework.Enums.Office365Geography.MEX
+  fullName: PnP.Framework.Enums.Office365Geography.MEX
+  nameWithType: Office365Geography.MEX
+- uid: PnP.Framework.Enums.Office365Geography.MYS
+  name: MYS
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_MYS
+  commentId: F:PnP.Framework.Enums.Office365Geography.MYS
+  fullName: PnP.Framework.Enums.Office365Geography.MYS
+  nameWithType: Office365Geography.MYS
 - uid: PnP.Framework.Enums.Office365Geography.NAM
   name: NAM
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_NAM
@@ -20693,6 +20747,18 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.NOR
   fullName: PnP.Framework.Enums.Office365Geography.NOR
   nameWithType: Office365Geography.NOR
+- uid: PnP.Framework.Enums.Office365Geography.NZL
+  name: NZL
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_NZL
+  commentId: F:PnP.Framework.Enums.Office365Geography.NZL
+  fullName: PnP.Framework.Enums.Office365Geography.NZL
+  nameWithType: Office365Geography.NZL
+- uid: PnP.Framework.Enums.Office365Geography.POL
+  name: POL
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_POL
+  commentId: F:PnP.Framework.Enums.Office365Geography.POL
+  fullName: PnP.Framework.Enums.Office365Geography.POL
+  nameWithType: Office365Geography.POL
 - uid: PnP.Framework.Enums.Office365Geography.QAT
   name: QAT
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_QAT
@@ -20705,6 +20771,12 @@ references:
   commentId: F:PnP.Framework.Enums.Office365Geography.SWE
   fullName: PnP.Framework.Enums.Office365Geography.SWE
   nameWithType: Office365Geography.SWE
+- uid: PnP.Framework.Enums.Office365Geography.TWN
+  name: TWN
+  href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_TWN
+  commentId: F:PnP.Framework.Enums.Office365Geography.TWN
+  fullName: PnP.Framework.Enums.Office365Geography.TWN
+  nameWithType: Office365Geography.TWN
 - uid: PnP.Framework.Enums.Office365Geography.ZAF
   name: ZAF
   href: api/PnP.Framework.Enums.Office365Geography.html#PnP_Framework_Enums_Office365Geography_ZAF

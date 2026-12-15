@@ -281,7 +281,7 @@ namespace PnP.Framework.Modernization.Transform
                         string preppedWikiText = "";
                         if (document.DocumentElement.Children.Length > 1)
                         {
-                            preppedWikiText = document.DocumentElement.Children[1].InnerHtml;
+                            preppedWikiText = document.DocumentElement.Children.ElementAt(1).InnerHtml;
                         }
                         // Step 2: split the html text in parts based upon the span we added
                         string[] splitText = preppedWikiText.Split(new string[] { "<span class=\"split\"></span>" }, StringSplitOptions.RemoveEmptyEntries);
@@ -302,9 +302,9 @@ namespace PnP.Framework.Modernization.Transform
                                             if (docTemp.DocumentElement.Children.Length > 1)
                                             {
                                                 // Remove empty DIV's as that's a net result of the splitting
-                                                StripEmptyDivAndPfromHtmlTree(docTemp.DocumentElement.Children[1]);
+                                                StripEmptyDivAndPfromHtmlTree(docTemp.DocumentElement.Children.ElementAt(1));
 
-                                                string updatedText = docTemp.DocumentElement.Children[1].InnerHtml;
+                                                string updatedText = docTemp.DocumentElement.Children.ElementAt(1).InnerHtml;
                                                 replacedWebPart.Properties["Text"] = updatedText;
                                             }
                                         }

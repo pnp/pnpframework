@@ -301,7 +301,7 @@ namespace PnP.Framework.Provisioning.Providers.Xml.V202604 {
         
         private bool requiredField;
         
-        private string[] textField;
+        private string textField;
         
         public PreferencesParameter() {
             this.requiredField = false;
@@ -332,7 +332,7 @@ namespace PnP.Framework.Provisioning.Providers.Xml.V202604 {
         
         /// <remarks/>
         [System.Xml.Serialization.XmlTextAttribute()]
-        public string[] Text {
+        public string Text {
             get {
                 return this.textField;
             }
@@ -2138,11 +2138,11 @@ namespace PnP.Framework.Provisioning.Providers.Xml.V202604 {
     [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://schemas.dev.office.com/PnP/2026/04/ProvisioningSchema")]
     public partial class TeamTemplate : BaseTeam {
         
-        private string[] textField;
+        private string textField;
         
         /// <remarks/>
         [System.Xml.Serialization.XmlTextAttribute()]
-        public string[] Text {
+        public string Text {
             get {
                 return this.textField;
             }
@@ -13267,7 +13267,7 @@ namespace PnP.Framework.Provisioning.Providers.Xml.V202604 {
         
         private bool overwriteField;
         
-        private string[] textField;
+        private string textField;
         
         public Theme() {
             this.isInvertedField = false;
@@ -13311,7 +13311,7 @@ namespace PnP.Framework.Provisioning.Providers.Xml.V202604 {
         
         /// <remarks/>
         [System.Xml.Serialization.XmlTextAttribute()]
-        public string[] Text {
+        public string Text {
             get {
                 return this.textField;
             }

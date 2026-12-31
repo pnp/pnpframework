@@ -6,10 +6,70 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
-## [Unreleased]
+## 1.23.0 - unreleased
 
 ### Added
 
+- Support for .NET 11.0 [#1339](https://github.com/pnp/pnpframework/pull/1339) [gautamdsheth - Gautam Sheth]
+
+### Changed
+
+- Dropped .NET 8.0 and .NET 9.0 support as they're not supported anymore [#1339](https://github.com/pnp/pnpframework/pull/1339) [gautamdsheth - Gautam Sheth]
+- Changed the `Text` property of the provisioning schema classes `PreferencesParameter`, `TeamTemplate` and `Theme` from `string[]` to `string` so theme palettes and Teams JSON templates keep their whitespace on .NET 11 [#1339](https://github.com/pnp/pnpframework/pull/1339) [gautamdsheth - Gautam Sheth]
+- Building the solution now requires the .NET 11.0 SDK and Visual Studio 2026 version 18.12 or later [#1339](https://github.com/pnp/pnpframework/pull/1339) [gautamdsheth - Gautam Sheth]
+- Improved rich-text conversion fidelity [#1328](https://github.com/pnp/pnpframework/pull/1328) [#1327](https://github.com/pnp/pnpframework/pull/1327) [YifengMao - Yifeng]
+- Fixed client-side component lookup and Contact web-part modernization for unconfigured contacts and missing email addresses [#1331](https://github.com/pnp/pnpframework/pull/1331) [#1330](https://github.com/pnp/pnpframework/pull/1330) [#1329](https://github.com/pnp/pnpframework/pull/1329) [YifengMao - Yifeng]
+- Improved modernization warnings for nonmatching list-view fallbacks and publishing failures, retaining returned server errors [#1334](https://github.com/pnp/pnpframework/pull/1334) [#1333](https://github.com/pnp/pnpframework/pull/1333) [YifengMao - Yifeng]
+- Fixed NoScript guards: respect tenant property-bag override, exempt SPFx custom actions #1227 [nicolaor - Rene Nicolao]
+- Added the missing Office 365 geography codes #1259 [svermaak - svermaak]
+
+## [1.22.0]
+
+### Changed
+
+- Added CK5 inline-image modernization with external HTTPS image ingestion [#1294](https://github.com/pnp/pnpframework/pull/1294) [YifengMao - Yifeng]
+- Improved rich-text conversion fidelity [#1325](https://github.com/pnp/pnpframework/pull/1325) [#1324](https://github.com/pnp/pnpframework/pull/1324) [#1323](https://github.com/pnp/pnpframework/pull/1323) [#1322](https://github.com/pnp/pnpframework/pull/1322) [#1321](https://github.com/pnp/pnpframework/pull/1321) [#1319](https://github.com/pnp/pnpframework/pull/1319) [#1318](https://github.com/pnp/pnpframework/pull/1318) [#1317](https://github.com/pnp/pnpframework/pull/1317) [#1315](https://github.com/pnp/pnpframework/pull/1315) [#1314](https://github.com/pnp/pnpframework/pull/1314) [#1312](https://github.com/pnp/pnpframework/pull/1312) [#1311](https://github.com/pnp/pnpframework/pull/1311) [#1310](https://github.com/pnp/pnpframework/pull/1310) [#1308](https://github.com/pnp/pnpframework/pull/1308) [YifengMao - Yifeng]
+- Improved web-part fidelity: preserved unresolved wiki web-part content [#1316](https://github.com/pnp/pnpframework/pull/1316), MediaWebPart mappings [#1307](https://github.com/pnp/pnpframework/pull/1307), Picture Library Slideshow and Page Viewer control data [#1304](https://github.com/pnp/pnpframework/pull/1304), and incomplete Summary Links entries [#1299](https://github.com/pnp/pnpframework/pull/1299) [YifengMao - Yifeng]
+- Extended built-in layout support for `WelcomeTOC.aspx` [#1295](https://github.com/pnp/pnpframework/pull/1295), `RollupPage` and `CuratedRollupPage` [#1298](https://github.com/pnp/pnpframework/pull/1298), document-workspace, project-site, Document Center, and basic-page layouts [#1300](https://github.com/pnp/pnpframework/pull/1300) [YifengMao - Yifeng]
+- Enhanced modernization preflight checks by rejecting unsupported cross-Web targets in the same site collection [#1313](https://github.com/pnp/pnpframework/pull/1313) and requiring Site Pages for eligible in-place publishing and Enterprise Wiki transformations [#1303](https://github.com/pnp/pnpframework/pull/1303) [YifengMao - Yifeng]
+- Normalized same-site page transformation state while preserving explicit target folders and page naming options [#1309](https://github.com/pnp/pnpframework/pull/1309) [YifengMao - Yifeng]
+- Added opt-in Enterprise Wiki modernization with compatible category/rating metadata migration via `EnableEnterpriseWikiCapabilities` (default `false`), reusing existing site columns; optional sidebar insertion via `IncludeEnterpriseWikiSidebar` requires destination renderer support [#1293](https://github.com/pnp/pnpframework/pull/1293) [YifengMao - Yifeng]
+- Fixed page transformation failures for missing embedded documents by retaining their original references, returning empty metadata, and logging a warning [#1292](https://github.com/pnp/pnpframework/pull/1292) [YifengMao - Yifeng]
+- Added opt-in in-place publishing page transformation within the same Web via `PublishingPageTransformator.CreateInPlace`, preserving the source publishing page [#1290](https://github.com/pnp/pnpframework/pull/1290) [TaoziZ03 - Tianyi Tao]
+- Fixed page transformation target name normalization, missing-image mapping defaults, and root web metadata loading [#1290](https://github.com/pnp/pnpframework/pull/1290) [TaoziZ03 - Tianyi Tao]
+- Enabled Provisioning of Shared Teams Channels #1128 [singingknight - Per Jakobsen]
+- Updates JSON control data handling for web parts #1277 [magarma - Miguel Angel García Martínez]
+- Fixed template provisioning so there is an option if pages should be extracted as Published or not #1275 [Magnus-K-work - Magnus-K-work]
+- Fixed detection of both unpublished and published news pages in page template extraction. #1270 [Magnus-K-work - Magnus-K-work]
+- Fixed missing ContentTypeId when extracting list and library data from a sub site #1253 [gszdev - gszdev]
+- Fixed FieldRef not exported when hidden in Content‑Type–Enabled list #1249 [wuxiaojun514 - wuxiaojun514]
+
+## [1.21.0]
+
+### Changed
+
+- Updates AngleSharp to 1.5.2 and AngleSharp.Css to 1.0.0. [Adam-IT - Adam Wójcik]
+- Fix ListUserDelta throwing on a null delta token and never returning one [svermaak]
+- Make the provisioning field XML cache thread safe- #1257 [svermaak]
+- Stop forcing a legacy TLS preference on net10.0 [svermaak]
+- Keep ListInstance DataSource across a template round trip- #1261 [svermaak]
+
+## [1.20.0]
+
+### Added
+
+### Changed
+
+- Bumped MSAL.NET to 4.85.2 #1245
+- Added support for DelosCloud, BleuCloud and GovSGCloud environment to support sovereign clouds #1245 [gautamdsheth - Gautam Sheth]
+- Fixed empty section issue deployed from XML-Template #1179 [czullu - Christian Zuellig]
+- Fixed Owner/Member add and delete issue #1247 [singingknight - Per Jakobsen] 
+
+## [1.19.0]
+
+### Added
+
+- Support for .NET 10.0
 - Provisioning engine support for flexible sections on pages #1159 [czullu - Christian Zuellig]
 
 ### Changed
@@ -18,6 +78,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 - Removed the dependency on Microsof.Graph packages #1003 [quails4Eva]
 - Fixed exception when trowing error message in page transformation #1158 [AlanJinTS - Yihua Jin]
 - Safely handle null footer DisplayName in ProvisionObjects to avoid REST API failure #1161 [vascoazevedo08 - Vasco Azevedo]
+- Fixed exporting vertical section controls with wrong Column #1232 [nicolaor - Rene Nicolao]
 
 ## [1.18.0]
 

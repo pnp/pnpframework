@@ -102,7 +102,7 @@ namespace Microsoft.SharePoint.Client
 
             await new SynchronizationContextRemover();
 
-#if !NET9_0
+#if !NET9_0_OR_GREATER
             // Set the TLS preference. Needed on some server os's to work when Office 365 removes support for TLS 1.0
             ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;
 #endif
@@ -506,7 +506,13 @@ namespace Microsoft.SharePoint.Client
                 }
                 else
                 {
-                    // In case of app only or SAML
+                    // CSOM can authenticate from the context's credentials as well as from request handlers.
+                    if (clientContext.Credentials != null && Uri.Compare(originalUri, siteUrl, UriComponents.SchemeAndServer,
+                        UriFormat.UriEscaped, StringComparison.OrdinalIgnoreCase) == 0)
+                    {
+                        clonedClientContext.Credentials = clientContext.Credentials;
+                    }
+
                     clonedClientContext.ExecutingWebRequest += (sender, webRequestEventArgs) =>
                     {
                         // Call the ExecutingWebRequest delegate method from the original ClientContext object, but pass along the webRequestEventArgs of 

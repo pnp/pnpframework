@@ -2914,14 +2914,6 @@ namespace PnP.Framework.Provisioning.ObjectHandlers
                     }
                 }
 
-                web.Context.Load(ct.FieldLinks);
-                web.Context.ExecuteQueryRetry();
-                foreach (var fieldLink in ct.FieldLinks)
-                {
-                    contentTypeFields.Add(new FieldRef() { Id = fieldLink.Id }); 
-                }
-
-
                 siteList.Context.Load(ct.FieldLinks, fls => fls.Include(
                     fl => fl.Id,
                     fl => fl.Name,
@@ -2931,6 +2923,7 @@ namespace PnP.Framework.Provisioning.ObjectHandlers
 
                 foreach (var fieldLink in ct.FieldLinks)
                 {
+                    contentTypeFields.Add(new FieldRef { Id = fieldLink.Id });
                     listContentType.FieldRefs.Add(new FieldRef
                     {
                         Id = fieldLink.Id,
@@ -2938,11 +2931,6 @@ namespace PnP.Framework.Provisioning.ObjectHandlers
                         Hidden = fieldLink.Hidden,
                         UpdateChildren = false
                     });
-
-                    if (!fieldLink.Hidden)
-                    {
-                        contentTypeFields.Add(new FieldRef() { Id = fieldLink.Id });
-                    }
                 }
 
                 list.ContentTypeBindings.Add(listContentType);

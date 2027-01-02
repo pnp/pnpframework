@@ -14,6 +14,7 @@
 		<RepositoryUrl>https://github.com/pnp/pnpframework</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageProjectUrl>https://aka.ms/pnp/framework</PackageProjectUrl>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<!-- Generate symbol packages (.snupkg) -->
 		<!-- You must publish both packages, the package that contains the dll (.nupkg) and the one that contains the symbols (.snupkg) -->
 		<IncludeSymbols>true</IncludeSymbols>

@@ -438,13 +438,14 @@ namespace Microsoft.SharePoint.Client
             if (!string.IsNullOrEmpty(searchSettingsValue))
             {
                 // Convert the settings into a typed object
-                var searchSettingsElement = JsonSerializer.Deserialize<JsonElement>(searchSettingsValue);
+                // Newtonsoft is used because the stored value can be single-quoted (e.g. {'Inherit':false,...}), which System.Text.Json rejects
+                var searchSettingsElement = Newtonsoft.Json.Linq.JObject.Parse(searchSettingsValue);
 
                 var searchSettings = new
                 {
-                    Inherit = searchSettingsElement.GetProperty("Inherit").ValueKind != JsonValueKind.Undefined ? searchSettingsElement.GetProperty("Inherit").GetBoolean() : false,
-                    ResultsPageAddress = searchSettingsElement.GetProperty("ResultsPageAddress").ValueKind != JsonValueKind.Undefined ? searchSettingsElement.GetProperty("ResultsPageAddress").GetString() : string.Empty,
-                    ShowNavigation = searchSettingsElement.GetProperty("ShowNavigation").ValueKind != JsonValueKind.Undefined ? searchSettingsElement.GetProperty("ShowNavigation").GetBoolean() : false
+                    Inherit = searchSettingsElement.Value<bool?>("Inherit") ?? false,
+                    ResultsPageAddress = searchSettingsElement.Value<string>("ResultsPageAddress") ?? string.Empty,
+                    ShowNavigation = searchSettingsElement.Value<bool?>("ShowNavigation") ?? false
                 };
 
                 if (searchSettings != null && !searchSettings.Inherit)
